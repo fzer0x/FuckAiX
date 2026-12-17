@@ -2,6 +2,16 @@
 
 All notable changes to **FuckAiX** are documented in this file.
 
+## [1.0.2] - 2026-12-17
+
+### Fixed
+- **Android 14–16+ Bootloop Prevention (`SdkSandbox`):** Replaced `pm disable-user` on `com.android.sdksandbox` and `com.android.adservices.api` (which caused `PackageManagerService.getRequiredSdkSandboxPackageName()` to crash on reboot with `found 0: matches=[]`) with boot-safe AOSP `device_config` kill-switches (`adservices` & `sdk_sandbox`), `adservices_enabled=0`, `appops` background denial, and `am force-stop`.
+
+### Added
+- `BOOT_CRITICAL_PACKAGES` hard guard in `SystemAiController` preventing `pm disable-user` and `pm uninstall` on boot-required APEX packages (`com.android.sdksandbox`, `com.google.android.sdksandbox`, `com.android.adservices.api`, `com.google.android.adservices.api`).
+- Automatic self-healing in `SystemAiController.inspectAll()` that re-enables any previously disabled boot-critical package before the next reboot.
+- Additional `device_config put on_device_personalization global_kill_switch` hardening for On-Device Personalization.
+
 ## [1.0.1] - 2026-12-16
 
 ### Added
