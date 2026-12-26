@@ -5,6 +5,7 @@
 **Modular System AI, Meta AI, TikTok Pitaya/ByteNN & Snapchat My AI Blocker for Android**
 
 [![Version](https://img.shields.io/badge/version-1.1.0-00E5FF?style=for-the-badge)](CHANGELOG.md)
+[![License](https://img.shields.io/badge/License-Closed%20Source-EF4444?style=for-the-badge)](#disclaimer--license)
 [![Android](https://img.shields.io/badge/Android-11%2B%20(API%2030%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![libxposed](https://img.shields.io/badge/libxposed-API%20102-10B981?style=for-the-badge)](https://github.com/libxposed)
@@ -27,7 +28,6 @@
 - [Requirements](#requirements)
 - [Installation & Setup](#installation--setup)
 - [Safety & Troubleshooting](#safety--troubleshooting)
-- [Build from Source](#build-from-source)
 - [Changelog](#changelog)
 - [Disclaimer & License](#disclaimer--license)
 
@@ -161,7 +161,7 @@ On-demand forensic scanner in the **Audit** tab:
 
 ## Installation & Setup
 
-1. Download and install the latest release APK (or [build from source](#build-from-source)).
+1. Download and install the latest release APK from the [Releases](../../releases) page.
 2. Open your Xposed Manager (**LSPosed / Vector**), enable **FuckAiX**, and verify the target apps are checked in the module scope (static scope pre-selects supported apps).
 3. Launch **FuckAiX** and grant **Superuser (Root)** permission when prompted.
 4. *(Optional)* In the **System** tab, pick a preset (**Balanced**, **Max Privacy**, or **Meta-Only**) or toggle individual targets.
@@ -182,23 +182,6 @@ On-demand forensic scanner in the **Audit** tab:
 
 ---
 
-## Build from Source
-
-```bash
-# Run all unit tests
-./gradlew :app:testDebugUnitTest
-
-# Build debug APK
-./gradlew :app:assembleDebug
-
-# Build release APK (R8 minified)
-./gradlew :app:assembleRelease
-```
-
-Release signing is configured automatically when either `keystore.properties` in the project root or the environment variables `RELEASE_STORE_FILE`, `RELEASE_STORE_PASSWORD`, `RELEASE_KEY_ALIAS`, and `RELEASE_KEY_PASSWORD` are provided (otherwise release falls back to debug signing).
-
----
-
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md) for the full version history and release notes.
@@ -207,4 +190,5 @@ See [CHANGELOG.md](CHANGELOG.md) for the full version history and release notes.
 
 ## Disclaimer & License
 
-This project is intended for **personal privacy, device ownership, and security research**. Use at your own risk; modifying system packages and runtime behavior requires root/Xposed privileges.
+**All Rights Reserved (Closed Source).**  
+FuckAiX is provided as prebuilt binary releases for **personal privacy, device ownership, and security research**. Redistribution, reverse engineering, or commercial use without explicit permission is prohibited. Use at your own risk; modifying system packages and runtime behavior requires root/Xposed privileges.
