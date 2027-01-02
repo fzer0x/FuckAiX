@@ -2,6 +2,11 @@
 
 All notable changes to **FuckAiX** are documented in this file.
 
+## [111-1.1.1] - 2027-01-02
+
+### Fixed
+- **TikTok Pitaya & ALog Disk Cleanup (`SystemAiController`):** Updated `tiktok_pitaya_cache` blocking to use recursive removal (`rm -rf`) and also purge `*.alog*` log files alongside `*pitaya*` logs/subdirectories in `files/logs/` for both **TikTok Global (`com.zhiliaoapp.musically`)** and **TikTok Asia (`com.ss.android.ugc.trill`)** across all Android user profiles.
+
 ## [110-1.1.0] - 2026-12-26
 
 ### Added
